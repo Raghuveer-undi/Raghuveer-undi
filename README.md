@@ -49,7 +49,7 @@
 ### 🧠 Mindful Cognitive Lens
 AI-powered Dyslexia Detection and Assessment System
 
-**Technologies:** React, TypeScript, Machine Learning, OCR, NLP
+**Technologies:** React,Machine Learning
 
 ### 📈 Student Performance Analysis
 Interactive Power BI Dashboard for Student Performance Analytics
@@ -59,12 +59,12 @@ Interactive Power BI Dashboard for Student Performance Analytics
 ### 💼 Career Guidance System
 Career recommendation platform for students
 
-**Technologies:** PHP, MySQL, HTML, CSS, JavaScript
+**Technologies:** MySQL, HTML, CSS, JavaScript
 
 ### ✅ Daily Task Manager
 Task management application with authentication
 
-**Technologies:** React, Node.js, Express.js, MongoDB
+**Technologies:** React
 
 ---
 
